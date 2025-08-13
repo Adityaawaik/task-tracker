@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Indie Flower", cursive;
+  font-weight: bolder;
+}
+body {
+  background-color: #d4a373;
+}
+
+.outerlayout {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.innerlayout {
+  width: 90%;
+  border: 2px solid black;
+  margin-top: 1rem;
+  text-align: center;
+  background-color: #faedcd;
+  border-radius: 1rem;
+}
+h3 {
+  margin-top: 1rem;
+  font-size: 2rem;
+}
+
+.writetask {
+  margin-left: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+input {
+  width: 50%;
+  height: 3rem;
+  margin: 1rem 0rem;
+  border-right: none;
+  padding: 1rem;
+  background-color: #fefae0;
+  border-radius: 0.2rem;
+  font-size: 1.3rem;
+  box-shadow: 2px 2px 6px 0px black;
+  border: none;
+}
+
+#tasktracker ::placeholder {
+  font-size: 2rem;
+}
+
+#plusbtn {
+  height: 3rem;
+  width: 51px;
+  border: none;
+  background-color: #d4a373;
+  color: white;
+  position: absolute;
+  right: 25%;
+  border-right: 2px solid black;
+  cursor: pointer;
+  border-radius: 0.2rem;
+}
+.manytask {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.addtask,
+.listOfTask {
+  width: 90%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: block;
+}
+
+.addtask {
+  position: relative;
+}
+li {
+  list-style-type: square;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-size: 1.5rem;
+}
+
+li::marker {
+  font-size: 1rem;
+  background-color: white;
+  color: white;
+  border: 1px solid black;
+}
